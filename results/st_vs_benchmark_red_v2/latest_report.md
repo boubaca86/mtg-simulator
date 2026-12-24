@@ -1,6 +1,6 @@
 # S.T vs Benchmark Red — V2 Fair-Search AI
 
-**Games:** 425,500
+**Games:** 426,000
 **S.T win rate:** 91.51%
 
 ## Fair-play checks
@@ -14,17 +14,17 @@
 
 | Card | Drawn WR | Not drawn WR | Delta | Cast WR | Cast rate |
 |---|---:|---:|---:|---:|---:|
-| Servitor | 93.43% | 87.70% | +5.74 pp | 93.72% | 64.99% |
-| Eradicator S.T | 93.04% | 88.73% | +4.31 pp | 95.01% | 57.69% |
-| Drop Pod S.T | 92.94% | 88.78% | +4.16 pp | 93.22% | 57.42% |
-| Pyroclast Squad S.T | 92.79% | 89.02% | +3.77 pp | 93.60% | 64.29% |
+| Servitor | 93.43% | 87.70% | +5.73 pp | 93.72% | 64.99% |
+| Eradicator S.T | 93.04% | 88.72% | +4.31 pp | 95.01% | 57.69% |
+| Drop Pod S.T | 92.94% | 88.78% | +4.16 pp | 93.21% | 57.42% |
+| Pyroclast Squad S.T | 92.79% | 89.02% | +3.77 pp | 93.60% | 64.28% |
 | Terminator S.T | 92.78% | 89.02% | +3.76 pp | 93.28% | 65.51% |
-| Exterminatus S.T | 88.94% | 92.22% | -3.28 pp | 0.00% | 0.00% |
-| Vindicator S.T | 90.15% | 92.34% | -2.19 pp | 92.39% | 4.25% |
+| Exterminatus S.T | 88.94% | 92.22% | -3.29 pp | 0.00% | 0.00% |
+| Vindicator S.T | 90.14% | 92.34% | -2.20 pp | 92.38% | 4.25% |
 | Infernus S.T | 91.94% | 90.69% | +1.25 pp | 93.09% | 61.40% |
-| Whirlwind S.T | 91.16% | 92.12% | -0.96 pp | 93.54% | 47.78% |
+| Whirlwind S.T | 91.16% | 92.12% | -0.96 pp | 93.54% | 47.79% |
 | Servo-Skull | 90.99% | 91.66% | -0.67 pp | 91.02% | 22.05% |
-| Demolitionist S.T | 91.56% | 91.42% | +0.13 pp | 93.24% | 47.02% |
+| Demolitionist S.T | 91.56% | 91.42% | +0.14 pp | 93.24% | 47.03% |
 
 ## Limits
 
